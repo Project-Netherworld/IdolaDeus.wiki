@@ -1,4 +1,4 @@
-Below are all of the settings provided in the Settings Builder, excluding the advanced prompt editors (W++ and SBF). To learn more about both, please click [here](https://github.com/KoboldAI/KoboldAI-Client/wiki/Pro-Tips#w). 
+Below are all of the settings provided in the Settings Builder, excluding the advanced prompt editor (W++). To learn more about both, please click [here](https://github.com/KoboldAI/KoboldAI-Client/wiki/Pro-Tips#w). 
 
 A small disclaimer is that many of the descriptions under the sampling settings heading are largely derived from [KoboldAI](https://github.com/KoboldAI/KoboldAI-Client/wiki/Settings#sampling-techniques) and [oogabooga UI](https://github.com/oobabooga/text-generation-webui/wiki/03-%E2%80%90-Parameters-Tab)'s descriptions on samplers, and it is recommended to read from these sources instead, as they provide a much more succinct description of the samplers provided below. 
 
